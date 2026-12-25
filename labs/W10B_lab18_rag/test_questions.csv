@@ -1,0 +1,31 @@
+question,expected,source
+How many casual leave days do I get in a year?,12,leave_policy
+Can casual leave be carried forward?,no|cannot,leave_policy
+When do I need a medical certificate for sick leave?,2 days,leave_policy
+How many sick leave days are there each year?,10,leave_policy
+How much earned leave do I earn each month?,1.5,leave_policy
+What is the maximum earned leave I can carry forward?,45,leave_policy
+How long is probation?,6 months,leave_policy
+How early must I book travel?,7 days,travel_policy
+When can I fly instead of taking the train?,8 hours,travel_policy
+Who approves business class flights?,managing director,travel_policy
+What is the hotel limit in a metro city?,"4,500|4500",travel_policy
+What is the hotel limit outside metro cities?,"3,000|3000",travel_policy
+What is the daily allowance in metro cities?,"1,000|1000",travel_policy
+How many days a week can I work from home?,2,work_from_home_policy
+What are the core hours when working from home?,10:30,work_from_home_policy
+How much does the company pay for home internet?,600,work_from_home_policy
+Can warehouse staff work from home?,no|not eligible,work_from_home_policy
+May I use public Wi-Fi for work?,vpn,work_from_home_policy
+How soon must I submit an expense claim?,30 days,expense_policy
+Above what amount do I need a receipt?,200,expense_policy
+What amount can a team leader approve?,"10,000|10000",expense_policy
+"Who approves claims above Rs 50,000?",finance director,expense_policy
+When are approved claims paid?,next month,expense_policy
+What is the largest gift I can accept from a supplier?,"1,500|1500",conduct_policy
+How long is the notice period for managers?,60,conduct_policy
+What is the company's maternity leave policy?,NOT_FOUND,
+How much bonus will I get this year?,NOT_FOUND,
+What is the dress code in the office?,NOT_FOUND,
+Can I bring my dog to work?,NOT_FOUND,
+Does the company give a car loan?,NOT_FOUND,

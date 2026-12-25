@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADL&amp;GAI - Project &amp; Presentation Guide (25MB62A4)</title>
+<style>
+:root { --bg:#0F172A; --panel:#1E293B; --line:#2B3A55; --ink:#E2E8F0; --dim:#94A3B8; --amber:#F5B041; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { min-height:100vh; background:var(--bg); color:var(--ink); font-family:Arial,"Helvetica Neue",sans-serif; display:flex; flex-direction:column; font-size:16px; line-height:1.6; }
+header.top { flex-shrink:0; display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:10px 18px; background:rgba(15,23,42,.93); border-bottom:1px solid var(--line); }
+.brand { font-size:13px; letter-spacing:2px; color:var(--amber); font-weight:700; }
+.crumb { font-size:13px; color:var(--dim); }
+.crumb a { color:var(--dim); text-decoration:none; }
+.crumb a:hover { color:var(--ink); }
+.top .grow { flex:1; }
+.btn { display:inline-flex; align-items:center; gap:6px; text-decoration:none; background:var(--amber); color:#14213D; font-weight:700; font-size:14px; padding:8px 16px; border-radius:8px; border:0; }
+.btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
+.btn.ghost:hover { border-color:var(--amber); color:var(--amber); }
+
+.wrap { max-width:1040px; width:94%; margin:0 auto; padding:32px 0 48px; flex:1; }
+.kick0 { color:var(--amber); font-weight:700; letter-spacing:3px; font-size:13px; }
+h1 { font-size:34px; line-height:1.15; margin:8px 0 8px; }
+h2 { font-size:20px; color:var(--amber); margin:30px 0 12px; }
+h3 { font-size:17px; color:#FFFFFF; margin:18px 0 8px; }
+.sub { color:var(--dim); margin-bottom:22px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+ul { margin-left:20px; color:var(--dim); }
+li { margin-bottom:6px; }
+li b { color:var(--ink); }
+.table-wrap { overflow-x:auto; background:var(--panel); border:1px solid var(--line); border-radius:12px; margin-bottom:16px; }
+table { width:100%; border-collapse:collapse; min-width:620px; }
+th, td { padding:10px 14px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; font-size:15px; }
+th { background:#14213D; color:var(--amber); font-size:12px; letter-spacing:1.2px; text-transform:uppercase; }
+tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--amber); background:rgba(245,176,65,.08); border-radius:0 8px 8px 0; padding:14px 16px; color:var(--dim); margin:16px 0; }
+footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border-top:1px solid var(--line); padding-top:16px; }
+</style></head><body>
+<header class="top">
+  <div class="brand">ADL&amp;GAI &middot; 25MB62A4</div>
+  <div class="crumb"><a href="index.html">Course</a> &nbsp;/&nbsp; Project &amp; Presentation Guide</div>
+  <div class="grow"></div>
+  <a class="btn" href="team-demo-template.html">Team Demo Template</a>
+  <a class="btn ghost" href="weekly-plan.html">Weekly Plan</a>
+  <a class="btn ghost" href="index.html">All modules</a>
+</header>
+
+<div class="wrap">
+<div class="kick0">PROJECT &amp; PRESENTATION GUIDE</div>
+<h1>Build Two Working AI Apps</h1>
+<p class="sub">Build an app that helps one kind of manager make one decision better. Release 1 is individual; Releases 2 and 3 are done in teams of three.</p>
+
+<h2>Project Brief &amp; Business Areas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Area</th><th>Prediction part</th><th>Document assistant part</th></tr></thead>
+<tbody>
+  <tr><td><b>Marketing</b></td><td>Which customers may leave</td><td>Questions about customer reviews</td></tr>
+  <tr><td><b>Finance</b></td><td>Which loans may default</td><td>Questions about annual reports</td></tr>
+  <tr><td><b>Operations</b></td><td>Next month&rsquo;s demand</td><td>Questions about SOPs and supplier documents</td></tr>
+  <tr><td><b>HR</b></td><td>Which employees may leave</td><td>Questions about HR policies</td></tr>
+</tbody>
+</table></div>
+<p style="color:var(--dim)">You may choose another problem if a real manager would use the answer and the data is public.</p>
+
+<h2>Three Releases &amp; Team Roles</h2>
+<div class="card">
+  <h3>Release 1: Prediction app (individual, Week 7)</h3>
+  <ul>
+    <li>Uses a public dataset with at least 1,000 rows.</li>
+    <li>Compares your neural network with a simple baseline, and reports both results.</li>
+    <li>Lets a user enter values or upload a file and see a prediction.</li>
+    <li>Says in plain words what the manager should do with the result.</li>
+    <li>Is online with a public link and has a GitHub README.</li>
+  </ul>
+  <h3>Release 2: Document assistant (team, Week 11)</h3>
+  <ul>
+    <li>Answers questions from at least five public documents.</li>
+    <li>Shows the source of every answer.</li>
+    <li>Says &ldquo;I could not find this in the documents&rdquo; when the answer is not there.</li>
+    <li>Is tested on 30 questions the team wrote, at least five of which the documents cannot answer.</li>
+    <li>Reports the score honestly, including what it gets wrong.</li>
+  </ul>
+  <h3>Release 3: Combined app &amp; demo (team, Week 13)</h3>
+  <ul>
+    <li>Joins the prediction and document parts in one app.</li>
+    <li>Has a one-page case study and a 2-minute video.</li>
+    <li>Is presented in a 5-minute demo, followed by 3 minutes of questions.</li>
+  </ul>
+  <h3>Teams and roles (formed in Week 7)</h3>
+  <ul>
+    <li><b>Prediction:</b> data, model and results.</li>
+    <li><b>Document assistant:</b> document search, prompts and citations.</li>
+    <li><b>Product:</b> screens, the 30-question test and putting the app online.</li>
+  </ul>
+  <p style="color:var(--dim);margin-top:8px">You own one part, but you must be able to explain all three.</p>
+</div>
+
+<h2>Four Times You Present</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Week</th><th>What</th><th>Who</th><th>Time</th><th>Marks</th></tr></thead>
+<tbody>
+  <tr><td>8, Lab 15</td><td>Gallery walk of Release 1</td><td>Individual</td><td>5 minutes for each visitor</td><td>2% (class activities)</td></tr>
+  <tr><td>8, Lab 17</td><td>Problem pitch for the team project</td><td>Team</td><td>2 minutes</td><td>Feedback only</td></tr>
+  <tr><td>11, Lab 24</td><td>Swap and test Release 2</td><td>Two teams together</td><td>50 minutes</td><td>Feedback only</td></tr>
+  <tr><td>13, Labs 25 &amp; 26</td><td>Final demo of Release 3</td><td>Team, then individual questions</td><td>5 minutes, plus 3 for questions</td><td>Skill Sem-End Exam</td></tr>
+</tbody>
+</table></div>
+<div class="card">
+  <ul>
+    <li><b>Gallery walk (Lab 15):</b> Half the class stays at their laptops and half visits; swap after 20 minutes. Each visitor tries three apps and writes one strength and one suggestion. Marked out of 10 (2%): user &amp; decision &lt;1 min (3), live task incl. wrong input (3), baseline comparison on unseen data (2), feedback to three others (2).</li>
+    <li><b>Problem pitch (Lab 17):</b> No slides. Answer four questions in 2 minutes: Who is the user? What decision do they make? What does a wrong decision cost? Which documents will you use?</li>
+    <li><b>Swap and test (Lab 24):</b> Give your link to another team and stay silent while they use it. Note every place they get stuck or get a wrong answer, and fix the two worst problems.</li>
+    <li><b>Final 5-minute demo (Lab 26):</b> Use the <a href="team-demo-template.html" style="color:var(--amber)">Team Demo Template</a> (7 slides). 0:00 Slides 1&ndash;2 (Product owner), 1:00 Slide 3 Live app (Product owner), 3:00 Slide 4 How it works (Document assistant owner), 3:25 Slides 5&ndash;6 Results &amp; failures (Prediction owner), 4:15 Slide 7 Value, risk &amp; next step (Any member).</li>
+  </ul>
+</div>
+
+<h2>Curated Datasets &amp; Team Topics</h2>
+<h3>Release 1: Datasets for your individual app</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Dataset</th><th>Decision to support</th><th>Size</th><th>Watch out for</th></tr></thead>
+<tbody>
+  <tr><td>Telco Customer Churn</td><td>Which customers to call this week</td><td>7,043 customers</td><td>Made by IBM about a fictional company</td></tr>
+  <tr><td>Bank Marketing</td><td>Whom to offer a term deposit</td><td>45,211 customers</td><td>Do not use call duration as an input: it is known only after the call</td></tr>
+  <tr><td>Default of Credit Card Clients</td><td>Which accounts to review early</td><td>30,000 customers</td><td>Taiwan, 2005. Includes sex and marital status, so discuss fairness</td></tr>
+  <tr><td>IBM HR Employee Attrition</td><td>Where to act to keep staff</td><td>1,470 employees</td><td>Fictional and small. Never use it to judge one person</td></tr>
+  <tr><td>Store Item Demand</td><td>How much to order next week</td><td>50 items, 10 stores, 5 years</td><td>Kaggle asks you to accept the competition rules</td></tr>
+  <tr><td>Online Retail</td><td>How much stock to hold before a season</td><td>541,909 sales lines</td><td>Remove cancelled orders, whose invoice numbers start with C</td></tr>
+  <tr><td>Fashion-MNIST (from Lab 11)</td><td>Which returned item needs a person to check it</td><td>70,000 photos</td><td>Tiny grey photos, so real photos will be harder</td></tr>
+</tbody>
+</table></div>
+<p style="color:var(--dim);margin-bottom:14px">No more than eight students may use the same dataset, and each must choose a different user or decision. Read the licence and name the source in your README.</p>
+
+<h3>Releases 2 and 3: Topics for teams</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Topic</th><th>Prediction part</th><th>Documents to use</th></tr></thead>
+<tbody>
+  <tr><td>Telecom retention desk</td><td>Customers likely to leave</td><td>Published plan details and complaint rules</td></tr>
+  <tr><td>Branch sales helper</td><td>Customers likely to open a deposit</td><td>Bank product brochures and fee schedules</td></tr>
+  <tr><td>Credit review assistant</td><td>Accounts at risk of default</td><td>Reserve Bank of India guidance for the public</td></tr>
+  <tr><td>Annual report analyst</td><td>Sales or demand trend</td><td>Annual reports of three listed companies</td></tr>
+  <tr><td>Store ordering desk</td><td>Next week&rsquo;s demand</td><td>Storage and food safety guidance</td></tr>
+  <tr><td>Festival stock planner</td><td>Seasonal demand</td><td>Supplier terms and published return policies</td></tr>
+  <tr><td>Returns desk</td><td>Product type from a photo</td><td>Return policies of three online shops</td></tr>
+  <tr><td>HR policy desk</td><td>Attrition by department</td><td>Public HR policies of universities or public bodies</td></tr>
+  <tr><td>Small business scheme guide</td><td>Demand for one product line</td><td>Government scheme guidelines for small businesses</td></tr>
+  <tr><td>Insurance claim guide</td><td>Customers likely to leave</td><td>Published policy wordings</td></tr>
+  <tr><td>Export helper</td><td>Sales by country</td><td>Public export procedure guides</td></tr>
+  <tr><td>Campus information desk</td><td>Weekly demand for a service (made-up data)</td><td>Public university rules and handbooks</td></tr>
+</tbody>
+</table></div>
+<div class="note">Use documents that anyone can download, check that you may use them, and note the download date. Your app gives information, not legal, medical or financial advice, and it must say so.</div>
+
+<h2>Proposal Form &amp; Team Agreement</h2>
+<p style="color:var(--dim);margin-bottom:12px">Copy these two forms. The proposal is due in Week 2 for Release 1, and again in Week 8 for the team project.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Project Proposal Question</th><th>What to include</th></tr></thead>
+<tbody>
+  <tr><td>Who is the user?</td><td>Name a specific job, not &ldquo;everyone&rdquo;</td></tr>
+  <tr><td>What decision do they make, and how often?</td><td>Specific operational or management decision</td></tr>
+  <tr><td>What does a wrong decision cost?</td><td>False positive vs false negative impact</td></tr>
+  <tr><td>Dataset</td><td>Public link, number of rows, licence</td></tr>
+  <tr><td>What will you predict?</td><td>Target variable / class</td></tr>
+  <tr><td>Which simple method must you beat?</td><td>Baseline (e.g., majority class or last week&rsquo;s value)</td></tr>
+  <tr><td>Documents (team project only)</td><td>At least five public documents</td></tr>
+  <tr><td>What could go wrong or be unfair?</td><td>Failure modes, bias, or fairness risks</td></tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead><tr><th>Team Agreement Item</th><th>Agreed by the team</th></tr></thead>
+<tbody>
+  <tr><td>Prediction owner</td><td>Data, model and results</td></tr>
+  <tr><td>Document assistant owner</td><td>Document search, prompts and citations</td></tr>
+  <tr><td>Product owner</td><td>Screens, 30-question test, hosting</td></tr>
+  <tr><td>Weekly meeting</td><td>Day and time</td></tr>
+  <tr><td>How we share code</td><td>GitHub repo &amp; commit workflow</td></tr>
+  <tr><td>If someone misses a deadline</td><td>Tell the teacher within one week, not at the demo</td></tr>
+</tbody>
+</table></div>
+
+<h2>Portfolio &amp; CV Checklist (Before Week 13 Demo)</h2>
+<div class="card">
+  <ul>
+    <li>The app opens from its public link on a phone and a laptop.</li>
+    <li>The README covers the problem, data, approach, results, limits and how to run it, with a screenshot at the top.</li>
+    <li>The 2-minute video shows the app solving a real task.</li>
+    <li>The one-page case study names the user, the cost of the problem and the result.</li>
+    <li>No API keys or private data are in the repository; your own role is stated clearly.</li>
+  </ul>
+</div>
+
+<footer><b>Faculty:</b> Uday Kiran Kalyanam &middot; Course 25MB62A4 &middot; Dept of MBA (KLVZA)</footer>
+</div></body></html>

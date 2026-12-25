@@ -1,0 +1,1 @@
+{"auc": 0.804, "test_customers": 750, "features": ["tenure_months", "monthly_charge", "support_calls", "late_payments", "yearly_contract", "uses_app"]}

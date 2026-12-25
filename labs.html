@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADL&amp;GAI - All 26 Labs (25MB62A4)</title>
+<style>
+:root { --bg:#0F172A; --panel:#1E293B; --line:#2B3A55; --ink:#E2E8F0; --dim:#94A3B8; --amber:#F5B041; --due:#FB923C; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { min-height:100vh; background:var(--bg); color:var(--ink); font-family:Arial,"Helvetica Neue",sans-serif; display:flex; flex-direction:column; font-size:16px; line-height:1.55; }
+header.top { flex-shrink:0; display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:10px 18px; background:rgba(15,23,42,.93); border-bottom:1px solid var(--line); }
+.brand { font-size:13px; letter-spacing:2px; color:var(--amber); font-weight:700; }
+.crumb { font-size:13px; color:var(--dim); }
+.crumb a { color:var(--dim); text-decoration:none; }
+.crumb a:hover { color:var(--ink); }
+.top .grow { flex:1; }
+.btn { display:inline-flex; align-items:center; gap:6px; text-decoration:none; background:var(--amber); color:#14213D; font-weight:700; font-size:13px; padding:7px 14px; border-radius:8px; border:0; }
+.btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
+.btn.ghost:hover { border-color:var(--amber); color:var(--amber); }
+
+.wrap { max-width:1040px; width:94%; margin:0 auto; padding:32px 0 48px; flex:1; }
+.kick0 { color:var(--amber); font-weight:700; letter-spacing:3px; font-size:13px; }
+h1 { font-size:34px; line-height:1.15; margin:8px 0 8px; }
+.sub { color:var(--dim); margin-bottom:22px; }
+.note { border-left:4px solid var(--amber); background:rgba(245,176,65,.08); border-radius:0 8px 8px 0; padding:14px 16px; color:var(--dim); margin-bottom:24px; font-size:15px; }
+.note code { color:var(--amber); font-family:'Courier New',monospace; font-size:13px; }
+
+.wk-head { font-size:14px; letter-spacing:2px; color:var(--amber); font-weight:700; margin:26px 0 10px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+.lab-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
+.lab { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px 18px; display:flex; flex-direction:column; justify-content:space-between; gap:10px; }
+.lab .tag { font-size:11px; letter-spacing:1.5px; font-weight:700; color:var(--amber); text-transform:uppercase; }
+.lab .ttl { font-size:18px; font-weight:700; color:#FFFFFF; margin-top:2px; }
+.lab .meta { font-size:14px; color:var(--dim); }
+.lab .cmd { background:#0B1220; border:1px solid var(--line); border-radius:6px; padding:8px 10px; font-family:'Courier New',monospace; font-size:13px; color:#E2E8F0; overflow-x:auto; }
+.lab .ln { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.warn { color:var(--due); font-size:13px; font-weight:700; }
+footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border-top:1px solid var(--line); padding-top:16px; }
+
+@media (max-width:720px) {
+  .lab-grid { grid-template-columns:1fr; }
+}
+</style></head><body>
+<header class="top">
+  <div class="brand">ADL&amp;GAI &middot; 25MB62A4</div>
+  <div class="crumb"><a href="index.html">Course</a> &nbsp;/&nbsp; All 26 Labs</div>
+  <div class="grow"></div>
+  <a class="btn ghost" href="weekly-plan.html">Weekly Plan</a>
+  <a class="btn ghost" href="project.html">Project Guide</a>
+  <a class="btn ghost" href="index.html">All modules</a>
+</header>
+
+<div class="wrap">
+<div class="kick0">PRACTICALS &middot; TEACHING ORDER</div>
+<h1>All 26 Labs (Weeks 1&ndash;13)</h1>
+<p class="sub">Labs are listed in teaching order so each lab follows its lecture. Lab numbers match the course handout.</p>
+
+<div class="note">
+  <b style="color:var(--ink)">How to run these labs:</b><br>
+  &bull; <b>Notebook labs (Colab):</b> Click <i>Open in Colab</i>. Save a copy to your Drive before editing. Where a CSV is listed, download it and upload it when the notebook asks.<br>
+  &bull; <b>Local LLM notebooks (Labs 15, 16, 18):</b> Download and run on a lab PC with Ollama running (<code>ollama pull mistral</code> and <code>ollama pull nomic-embed-text</code>).<br>
+  &bull; <b>App labs (Streamlit):</b> Open the folder on GitHub or download the files, then run <code>pip install -r requirements.txt</code> and <code>streamlit run app.py</code>. GitHub Pages cannot run Streamlit apps &mdash; deploy yours on Streamlit Community Cloud.
+</div>
+
+<div class="wk-head" id="week1">WEEK 1</div>
+<div class="lab-grid">
+  <div class="lab" id="lab01">
+    <div><div class="tag">Lab 1 &middot; Notebook (Colab)</div><div class="ttl">Setup</div><div class="meta">Folder: <code>labs/W01A_lab01_setup/</code></div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W01A_lab01_setup/W01A_lab01_setup.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W01A_lab01_setup/W01A_lab01_setup.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab06">
+    <div><div class="tag">Lab 6 &middot; App (Streamlit)</div><div class="ttl">First Streamlit App</div><div class="meta">Folder: <code>labs/W01B_lab06_first_app/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W01B_lab06_first_app" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W01B_lab06_first_app/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week2">WEEK 2</div>
+<div class="lab-grid">
+  <div class="lab" id="lab02">
+    <div><div class="tag">Lab 2 &middot; Notebook (Colab)</div><div class="ttl">Perceptron</div><div class="meta">Folder: <code>labs/W02A_lab02_perceptron/</code></div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W02A_lab02_perceptron/W02A_lab02_perceptron.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W02A_lab02_perceptron/W02A_lab02_perceptron.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab07">
+    <div><div class="tag">Lab 7 &middot; App (Streamlit)</div><div class="ttl">Tables and KPIs</div><div class="meta">Folder: <code>labs/W02B_lab07_tables_kpis/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W02B_lab07_tables_kpis" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W02B_lab07_tables_kpis/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week3">WEEK 3</div>
+<div class="lab-grid">
+  <div class="lab" id="lab03">
+    <div><div class="tag">Lab 3 &middot; Notebook (Colab)</div><div class="ttl">Activation Functions</div><div class="meta">Folder: <code>labs/W03A_lab03_activations/</code></div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W03A_lab03_activations/W03A_lab03_activations.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W03A_lab03_activations/W03A_lab03_activations.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab04">
+    <div><div class="tag">Lab 4 &middot; Notebook (Colab)</div><div class="ttl">Churn Network</div><div class="meta">Upload <code>churn.csv</code> when the notebook asks.</div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W03B_lab04_churn_mlp/W03B_lab04_churn_mlp.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W03B_lab04_churn_mlp/churn.csv" download>Download churn.csv</a>
+      <a class="btn ghost" href="labs/W03B_lab04_churn_mlp/W03B_lab04_churn_mlp.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week4">WEEK 4</div>
+<div class="lab-grid">
+  <div class="lab" id="lab05">
+    <div><div class="tag">Lab 5 &middot; Notebook (Colab)</div><div class="ttl">Optimizers</div><div class="meta">Upload <code>churn.csv</code> when the notebook asks.</div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W04A_lab05_optimizers/W04A_lab05_optimizers.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W04A_lab05_optimizers/churn.csv" download>Download churn.csv</a>
+      <a class="btn ghost" href="labs/W04A_lab05_optimizers/W04A_lab05_optimizers.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab08">
+    <div><div class="tag">Lab 8 &middot; App (Streamlit)</div><div class="ttl">Input Widgets</div><div class="meta">Folder: <code>labs/W04B_lab08_widgets/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W04B_lab08_widgets" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W04B_lab08_widgets/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week5">WEEK 5</div>
+<div class="lab-grid">
+  <div class="lab" id="lab09">
+    <div><div class="tag">Lab 9 &middot; App (Streamlit)</div><div class="ttl">Layouts</div><div class="meta">Folder: <code>labs/W05A_lab09_layouts/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W05A_lab09_layouts" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W05A_lab09_layouts/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+  <div class="lab" id="lab10">
+    <div><div class="tag">Lab 10 &middot; App (Streamlit)</div><div class="ttl">File Upload and Memory</div><div class="meta">Folder: <code>labs/W05B_lab10_upload_state/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W05B_lab10_upload_state" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W05B_lab10_upload_state/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week6">WEEK 6</div>
+<div class="lab-grid">
+  <div class="lab" id="lab11">
+    <div><div class="tag">Lab 11 &middot; Notebook (Colab)</div><div class="ttl">CNN</div><div class="meta">Folder: <code>labs/W06A_lab11_cnn/</code></div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W06A_lab11_cnn/W06A_lab11_cnn.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W06A_lab11_cnn/W06A_lab11_cnn.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab12">
+    <div><div class="tag">Lab 12 &middot; Notebook (Colab)</div><div class="ttl">RNN</div><div class="meta">Upload <code>daily_sales.csv</code> when the notebook asks.</div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W06B_lab12_rnn/W06B_lab12_rnn.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W06B_lab12_rnn/daily_sales.csv" download>Download daily_sales.csv</a>
+      <a class="btn ghost" href="labs/W06B_lab12_rnn/W06B_lab12_rnn.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week7">WEEK 7</div>
+<div class="lab-grid">
+  <div class="lab" id="lab13">
+    <div><div class="tag">Lab 13 &middot; Notebook (Colab)</div><div class="ttl">LSTM</div><div class="meta">Upload <code>daily_sales.csv</code> when the notebook asks.</div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W07A_lab13_lstm/W07A_lab13_lstm.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W07A_lab13_lstm/daily_sales.csv" download>Download daily_sales.csv</a>
+      <a class="btn ghost" href="labs/W07A_lab13_lstm/W07A_lab13_lstm.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab14">
+    <div><div class="tag">Lab 14 &middot; App (Streamlit) &middot; Release 1</div><div class="ttl">Model Behind a Screen</div><div class="meta">Folder: <code>labs/W07B_lab14_model_app/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W07B_lab14_model_app" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W07B_lab14_model_app/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week8">WEEK 8</div>
+<div class="lab-grid">
+  <div class="lab" id="lab15">
+    <div><div class="tag">Lab 15 &middot; Notebook (Local Ollama)</div><div class="ttl">Ollama</div><div class="meta">Run this on a lab PC with Ollama running (not Colab).</div></div>
+    <div class="ln">
+      <a class="btn" href="labs/W08A_lab15_ollama/W08A_lab15_ollama.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab17">
+    <div><div class="tag">Lab 17 &middot; App (Streamlit)</div><div class="ttl">Chatbot</div><div class="meta">Folder: <code>labs/W08B_lab17_chatbot/</code> &middot; Needs Ollama or <code>MISTRAL_API_KEY</code>.</div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W08B_lab17_chatbot" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W08B_lab17_chatbot/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week9">WEEK 9</div>
+<div class="lab-grid">
+  <div class="lab" id="lab21">
+    <div><div class="tag">Lab 21 &middot; App (Streamlit)</div><div class="ttl">Compare Models</div><div class="meta">Folder: <code>labs/W09A_lab21_compare_models/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W09A_lab21_compare_models" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W09A_lab21_compare_models/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+  <div class="lab" id="lab23">
+    <div><div class="tag">Lab 23 &middot; App (Streamlit)</div><div class="ttl">Caching</div><div class="meta">Folder: <code>labs/W09B_lab23_caching/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W09B_lab23_caching" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W09B_lab23_caching/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week10">WEEK 10</div>
+<div class="lab-grid">
+  <div class="lab" id="lab16">
+    <div><div class="tag">Lab 16 &middot; Notebook (Local Ollama)</div><div class="ttl">Prompting</div><div class="meta">Run this on a lab PC with Ollama running (not Colab).</div></div>
+    <div class="ln">
+      <a class="btn" href="labs/W10A_lab16_prompting/W10A_lab16_prompting.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab18">
+    <div><div class="tag">Lab 18 &middot; Notebook (Local Ollama)</div><div class="ttl">RAG</div><div class="meta">Run this on a lab PC with Ollama running (not Colab). Includes sample <code>policies/</code> PDFs and <code>test_questions.csv</code>.</div></div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W10B_lab18_rag" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W10B_lab18_rag/W10B_lab18_rag.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week11">WEEK 11</div>
+<div class="lab-grid">
+  <div class="lab" id="lab20">
+    <div><div class="tag">Lab 20 &middot; App (Streamlit) &middot; Release 2</div><div class="ttl">Document Assistant</div><div class="meta">Folder: <code>labs/W11A_lab20_rag_app/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W11A_lab20_rag_app" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W11A_lab20_rag_app/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+  <div class="lab" id="lab24">
+    <div><div class="tag">Lab 24 &middot; App (Streamlit)</div><div class="ttl">Guardrails</div><div class="meta">Folder: <code>labs/W11B_lab24_guardrails/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W11B_lab24_guardrails" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W11B_lab24_guardrails/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week12">WEEK 12</div>
+<div class="lab-grid">
+  <div class="lab" id="lab19">
+    <div><div class="tag">Lab 19 &middot; Notebook (Colab GPU)</div><div class="ttl">Transformers and Diffusion</div><div class="meta">Folder: <code>labs/W12A_lab19_generative/</code></div><div class="warn">Choose a GPU runtime first (Runtime &rarr; Change runtime type &rarr; T4 GPU).</div></div>
+    <div class="ln">
+      <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W12A_lab19_generative/W12A_lab19_generative.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+      <a class="btn ghost" href="labs/W12A_lab19_generative/W12A_lab19_generative.ipynb" download>Download .ipynb</a>
+    </div>
+  </div>
+  <div class="lab" id="lab22">
+    <div><div class="tag">Lab 22 &middot; App (Streamlit)</div><div class="ttl">Images and Text</div><div class="meta">Folder: <code>labs/W12B_lab22_multimodal/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W12B_lab22_multimodal" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W12B_lab22_multimodal/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+</div>
+
+<div class="wk-head" id="week13">WEEK 13</div>
+<div class="lab-grid">
+  <div class="lab" id="lab25">
+    <div><div class="tag">Lab 25 &middot; App (Streamlit) &middot; Release 3</div><div class="ttl">Final Prototype</div><div class="meta">Folder: <code>labs/W13A_lab25_final_prototype/</code></div></div>
+    <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
+    <div class="ln">
+      <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W13A_lab25_final_prototype" target="_blank" rel="noopener">Open Folder</a>
+      <a class="btn ghost" href="labs/W13A_lab25_final_prototype/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+    </div>
+  </div>
+  <div class="lab" id="lab26">
+    <div><div class="tag">Lab 26 &middot; Demo Day (Sheet Only)</div><div class="ttl">Demo Day</div><div class="meta">Folder: <code>labs/W13B_lab26_demo_day/</code></div></div>
+    <div class="ln">
+      <a class="btn" href="labs/W13B_lab26_demo_day/LAB_SHEET.md" target="_blank">Lab Sheet</a>
+      <a class="btn ghost" href="team-demo-template.html">Demo Template</a>
+    </div>
+  </div>
+</div>
+
+<footer><b>Faculty:</b> Uday Kiran Kalyanam &middot; Course 25MB62A4 &middot; Dept of MBA (KLVZA)</footer>
+</div></body></html>
