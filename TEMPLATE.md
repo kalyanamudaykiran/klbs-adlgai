@@ -7,12 +7,12 @@
 - Slide canvas: `1280 × 720px` `.stage` with `fit()` scaling, `#/N` hash routing, `F` fullscreen, tap/swipe/keyboard nav.
 
 ## Pages
-- `index.html` — Course hub (Intro + Units 1–4 + Weekly Plan/Labs + Project/Marks)
+- `index.html` — Course hub (Intro + CO1–CO4 + Weekly Plan/Labs + Project/Marks)
 - `intro.html` — Session 1 Course Introduction (8 slides)
-- `unit1/unit1-slides.html` — Unit 1 (43 slides)
-- `unit2/unit2-slides.html` — Unit 2 (43 slides)
-- `unit3/unit3-slides.html` — Unit 3 (37 slides)
-- `unit4/unit4-slides.html` — Unit 4 (37 slides)
+- `co1/co1-slides.html` — CO1 (43 slides)
+- `co2/co2-slides.html` — CO2 (43 slides)
+- `co3/co3-slides.html` — CO3 (37 slides)
+- `co4/co4-slides.html` — CO4 (37 slides)
 - `team-demo-template.html` — Release 3 Team Demo Template (7 slides)
 - `weekly-plan.html` — 13-week schedule
 - `labs.html` — All 26 labs in teaching order (`labs/W01A_lab01_setup/` … `labs/W13B_lab26_demo_day/`)

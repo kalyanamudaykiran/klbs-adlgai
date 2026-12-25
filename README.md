@@ -16,8 +16,8 @@ Course website for **Applied Deep Learning and Generative AI** (MBA, 2026–27 E
 4. GitHub Pages automatically updates the live site in about 1–2 minutes.
 
 ### 2. Add or replace a slide file
-- Unit slide decks live in `unit1/unit1-slides.html`, `unit2/unit2-slides.html`, `unit3/unit3-slides.html`, and `unit4/unit4-slides.html`.
-- You can also upload a PDF (without speaker notes) into a unit folder and link to it from `index.html` or `weekly-plan.html`.
+- Unit slide decks live in `co1/co1-slides.html`, `co2/co2-slides.html`, `co3/co3-slides.html`, and `co4/co4-slides.html`.
+- You can also upload a PDF (without speaker notes) into a CO folder and link to it from `index.html` or `weekly-plan.html`.
 - **Never** upload `.pptx` files directly or any slide HTML containing speaker notes.
 
 ### 3. Safety check before pushing from your computer
