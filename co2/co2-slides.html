@@ -43,6 +43,10 @@ header.top { flex-shrink:0; display:flex; align-items:center; gap:14px; flex-wra
   border-left:1px solid var(--line); padding-left:14px; display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
 .hint kbd { background:var(--panel); border:1px solid var(--line); border-radius:4px;
   padding:1px 6px; font-size:11px; color:var(--ink); }
+
+.jumps { display:flex; align-items:center; gap:5px; border-left:1px solid var(--line); padding-left:12px; flex-wrap:wrap; }
+.jumps button { width:auto; height:auto; border-radius:6px; padding:4px 9px; font-size:12px; font-weight:700; }
+.jumps button.cur { background:var(--amber); color:#14213D; border-color:var(--amber); }
 </style>
 </head>
 <body>
@@ -106,6 +110,7 @@ header.top { flex-shrink:0; display:flex; align-items:center; gap:14px; flex-wra
     <button id="prev" aria-label="Previous">&#8249;</button>
     <span class="count" id="count"></span>
     <button id="next" aria-label="Next">&#8250;</button>
+    <div class="jumps" aria-label="Jump to lecture"><button type="button" data-slide="1" onclick="go(1)">L8</button><button type="button" data-slide="7" onclick="go(7)">L9</button><button type="button" data-slide="13" onclick="go(13)">L10</button><button type="button" data-slide="19" onclick="go(19)">L11</button><button type="button" data-slide="25" onclick="go(25)">L12</button><button type="button" data-slide="31" onclick="go(31)">L13</button><button type="button" data-slide="37" onclick="go(37)">L14</button></div>
     <div class="hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> turn &middot; <kbd>F</kbd> fullscreen &middot; tap the slide or swipe</div>
   </div>
 </div>
@@ -131,6 +136,12 @@ function go(i, push) {
   for (var j = 0; j < n; j++) slides[j].classList.toggle('active', j === cur);
   document.getElementById('count').textContent = (cur + 1) + ' / ' + n;
   bar.style.width = ((cur + 1) / n * 100) + '%';
+  var jbtns = document.querySelectorAll('.jumps button');
+  for (var k = 0; k < jbtns.length; k++) {
+    var st = parseInt(jbtns[k].getAttribute('data-slide'), 10);
+    var nx = (k + 1 < jbtns.length) ? parseInt(jbtns[k + 1].getAttribute('data-slide'), 10) : n;
+    jbtns[k].classList.toggle('cur', cur >= st && cur < nx);
+  }
   if (push !== false && location.hash !== '#/' + (cur + 1))
     history.replaceState(null, '', '#/' + (cur + 1));
 }

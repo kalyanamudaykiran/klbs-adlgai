@@ -150,6 +150,12 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <h2>Proposal Form &amp; Team Agreement</h2>
 <p style="color:var(--dim);margin-bottom:12px">Copy these two forms. The proposal is due in Week 2 for Release 1, and again in Week 8 for the team project.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+  <button type="button" class="btn" onclick="copyTpl('proposal', this)">Copy Proposal (Markdown)</button>
+  <button type="button" class="btn ghost" onclick="copyTpl('agreement', this)">Copy Team Agreement (Markdown)</button>
+  <button type="button" class="btn ghost" onclick="copyTpl('readme', this)">Copy GitHub README Template</button>
+  <button type="button" class="btn ghost" onclick="copyTpl('casestudy', this)">Copy Case Study Template</button>
+</div>
 <div class="table-wrap"><table>
 <thead><tr><th>Project Proposal Question</th><th>What to include</th></tr></thead>
 <tbody>
@@ -187,4 +193,97 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 </div>
 
 <footer><b>Faculty:</b> Uday Kiran Kalyanam &middot; Course 25MB62A4 &middot; Dept of MBA (KLVZA)</footer>
-</div></body></html>
+</div>
+<script>
+var TPLS = {
+  proposal: [
+    "# Project Proposal",
+    "",
+    "| Question | Your answer |",
+    "|---|---|",
+    "| Who is the user? (a job, not 'everyone') | |",
+    "| What decision do they make, and how often? | |",
+    "| What does a wrong decision cost? | |",
+    "| Dataset: link, number of rows, licence | |",
+    "| What will you predict? | |",
+    "| Which simple method must you beat? | |",
+    "| Documents: at least five (team project only) | |",
+    "| What could go wrong or be unfair? | |"
+  ].join("\n"),
+  agreement: [
+    "# Team Agreement",
+    "",
+    "| Item | Agreed by the team |",
+    "|---|---|",
+    "| Prediction owner | |",
+    "| Document assistant owner | |",
+    "| Product owner | |",
+    "| Weekly meeting: day and time | |",
+    "| How we share code | |",
+    "| What we do if someone misses a deadline | |"
+  ].join("\n"),
+  readme: [
+    "# [App name]",
+    "[One sentence: who it helps and with which decision.]",
+    "",
+    "![Screenshot](screenshot.png)",
+    "",
+    "**Try it:** [public link] | **Video:** [2-minute link]",
+    "",
+    "## The problem",
+    "[Who has it, how often, and what it costs. Give the source of any figure.]",
+    "",
+    "## What it does",
+    "- [Prediction part]",
+    "- [Document part]",
+    "",
+    "## Results",
+    "| Test | Baseline | Our app |",
+    "|---|---|---|",
+    "| Prediction ([metric]) on [N] unseen rows | | |",
+    "| Document questions answered correctly, out of 30 | | |",
+    "",
+    "## What it gets wrong",
+    "[Two honest examples.]",
+    "",
+    "## Data",
+    "[Name, link and licence.] No personal data is used.",
+    "",
+    "## Run it yourself",
+    "```",
+    "pip install -r requirements.txt",
+    "streamlit run app.py",
+    "```",
+    "",
+    "## Team",
+    "[Name: what you built]",
+    "",
+    "AI tools were used for: [be specific]."
+  ].join("\n"),
+  casestudy: [
+    "# Case study: [app name] (one page)",
+    "",
+    "**User and decision.** [Role] must decide [decision] every [week or day].",
+    "",
+    "**Cost of the problem.** [Figure and source, or a clearly labelled estimate.]",
+    "",
+    "**What we built.** [Three sentences without technical words.]",
+    "",
+    "**What we measured.** [Baseline against our result, on how many unseen cases.]",
+    "",
+    "**What it means.** [Estimated saving. Show the calculation and assumptions.]",
+    "",
+    "**Risks and limits.** [Where a person must still check.]",
+    "",
+    "**Next step.** [What you would do with four more weeks.]"
+  ].join("\n")
+};
+function copyTpl(which, btn) {
+  var orig = btn.textContent;
+  navigator.clipboard.writeText(TPLS[which]).then(function() {
+    btn.textContent = "Copied!";
+    setTimeout(function() { btn.textContent = orig; }, 1400);
+  });
+}
+</script>
+</body></html>

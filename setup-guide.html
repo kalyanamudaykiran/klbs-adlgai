@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADL&amp;GAI - Setup &amp; Troubleshooting Guide (25MB62A4)</title>
+<style>
+:root { --bg:#0F172A; --panel:#1E293B; --line:#2B3A55; --ink:#E2E8F0; --dim:#94A3B8; --amber:#F5B041; --ok:#5EEAD4; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { min-height:100vh; background:var(--bg); color:var(--ink); font-family:Arial,"Helvetica Neue",sans-serif; display:flex; flex-direction:column; font-size:16px; line-height:1.6; }
+header.top { flex-shrink:0; display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:10px 18px; background:rgba(15,23,42,.93); border-bottom:1px solid var(--line); }
+.brand { font-size:13px; letter-spacing:2px; color:var(--amber); font-weight:700; }
+.crumb { font-size:13px; color:var(--dim); }
+.crumb a { color:var(--dim); text-decoration:none; }
+.crumb a:hover { color:var(--ink); }
+.top .grow { flex:1; }
+.btn { display:inline-flex; align-items:center; gap:6px; text-decoration:none; background:var(--amber); color:#14213D; font-weight:700; font-size:14px; padding:8px 16px; border-radius:8px; border:0; cursor:pointer; }
+.btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
+.btn.ghost:hover { border-color:var(--amber); color:var(--amber); }
+
+.wrap { max-width:960px; width:94%; margin:0 auto; padding:32px 0 48px; flex:1; }
+.kick0 { color:var(--amber); font-weight:700; letter-spacing:3px; font-size:13px; }
+h1 { font-size:34px; line-height:1.15; margin:8px 0 8px; }
+h2 { font-size:21px; color:var(--amber); margin:28px 0 10px; }
+.sub { color:var(--dim); margin-bottom:22px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+ol, ul { margin-left:20px; color:var(--dim); }
+li { margin-bottom:6px; }
+li b { color:var(--ink); }
+code { font-family:'Courier New',monospace; font-size:13.5px; color:var(--amber); background:rgba(245,176,65,.09); padding:1px 5px; border-radius:4px; }
+.cmd-box { display:flex; align-items:center; justify-content:space-between; gap:10px; background:#0B1220; border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin:10px 0; }
+.cmd-box pre { font-family:'Courier New',monospace; font-size:13.5px; color:#E2E8F0; overflow-x:auto; margin:0; }
+.cp { background:transparent; color:var(--amber); border:1px solid var(--line); border-radius:6px; padding:4px 10px; font-size:12px; font-weight:700; cursor:pointer; flex-shrink:0; }
+.cp:hover { border-color:var(--amber); }
+.note { border-left:4px solid var(--amber); background:rgba(245,176,65,.08); border-radius:0 8px 8px 0; padding:14px 16px; color:var(--dim); margin:16px 0; }
+footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border-top:1px solid var(--line); padding-top:16px; }
+</style></head><body>
+<header class="top">
+  <div class="brand">ADL&amp;GAI &middot; 25MB62A4</div>
+  <div class="crumb"><a href="index.html">Course</a> &nbsp;/&nbsp; Setup &amp; Troubleshooting</div>
+  <div class="grow"></div>
+  <a class="btn ghost" href="labs.html">All 26 Labs</a>
+  <a class="btn ghost" href="weekly-plan.html">Weekly Plan</a>
+  <a class="btn ghost" href="index.html">All modules</a>
+</header>
+
+<div class="wrap">
+<div class="kick0">GETTING STARTED &middot; ZERO FRICTION</div>
+<h1>Setup &amp; Troubleshooting Guide</h1>
+<p class="sub">Step-by-step help for the four places beginners get stuck: Google Colab, local Streamlit apps, deploying online, and Ollama.</p>
+
+<h2>1. Google Colab Notebooks (Labs 1&ndash;5, 11&ndash;13, 19)</h2>
+<div class="card">
+  <ol>
+    <li>Click <b>Open in Colab</b> on the <a href="labs.html" style="color:var(--amber)">Labs page</a>.</li>
+    <li>Click <b>File &rarr; Save a copy in Drive</b> before editing so your changes are saved.</li>
+    <li>For <b>Labs 4, 5, 12, and 13</b>: download the matching CSV (<code>churn.csv</code> or <code>daily_sales.csv</code>) from the Labs page, then upload it when the notebook cell asks.</li>
+    <li>For <b>Lab 19</b>: switch to a GPU first (<b>Runtime &rarr; Change runtime type &rarr; T4 GPU</b>).</li>
+  </ol>
+</div>
+
+<h2>2. Running Streamlit Apps Locally (App Labs 6&ndash;10, 14, 17, 20&ndash;25)</h2>
+<div class="card">
+  <ol>
+    <li>Open the lab folder on GitHub (or download the files from <a href="labs.html" style="color:var(--amber)">Labs</a> into one folder on your laptop).</li>
+    <li>Open a terminal inside that folder (Windows: type <code>cmd</code> in the folder address bar; Mac: right-click folder &rarr; <i>New Terminal at Folder</i>).</li>
+    <li>Install packages once, then start the app:</li>
+  </ol>
+  <div class="cmd-box"><pre>pip install -r requirements.txt
+streamlit run app.py</pre><button class="cp" onclick="cp(this)">Copy</button></div>
+  <p style="color:var(--dim);font-size:14px">If <code>pip</code> or <code>streamlit</code> is not found on Windows, try <code>python -m pip install -r requirements.txt</code> and <code>python -m streamlit run app.py</code>.</p>
+</div>
+
+<h2>3. Putting Your App Online (Streamlit Community Cloud)</h2>
+<div class="card">
+  <ol>
+    <li>Push your app files (<code>app.py</code>, <code>requirements.txt</code>, and any data/PDFs) to your own public GitHub repo.</li>
+    <li>Sign in to <a href="https://share.streamlit.io" target="_blank" rel="noopener" style="color:var(--amber)">share.streamlit.io</a> with GitHub, click <b>Create app</b>, and select your repo and <code>app.py</code>.</li>
+    <li><b>Never put API keys in GitHub.</b> For LLM apps (Release 2 &amp; 3), go to <b>App Settings &rarr; Secrets</b> on Streamlit Cloud and add:</li>
+  </ol>
+  <div class="cmd-box"><pre>MISTRAL_API_KEY = "your-key-here"</pre><button class="cp" onclick="cp(this)">Copy</button></div>
+</div>
+
+<h2>4. Running Ollama on a Lab PC (Labs 15&ndash;18, 20&ndash;22, 24&ndash;25)</h2>
+<div class="card">
+  <p style="color:var(--dim);margin-bottom:8px">Ollama runs language models locally without an API key. Start Ollama, then download the two required models once:</p>
+  <div class="cmd-box"><pre>ollama pull mistral
+ollama pull nomic-embed-text</pre><button class="cp" onclick="cp(this)">Copy</button></div>
+  <p style="color:var(--dim);margin-top:8px"><b>Low-memory laptop?</b> Pull the smaller 3B model and set <code>LOCAL_MODEL</code> before running:</p>
+  <div class="cmd-box"><pre>ollama pull llama3.2:3b</pre><button class="cp" onclick="cp(this)">Copy</button></div>
+  <p style="color:var(--dim);font-size:14px">Windows: <code>set LOCAL_MODEL=llama3.2:3b</code> &nbsp;|&nbsp; Mac/Linux: <code>export LOCAL_MODEL=llama3.2:3b</code></p>
+</div>
+
+<div class="note"><b style="color:var(--ink)">Remember:</b> All customer, sales, and policy files in <code>labs/</code> are made up for teaching. Never upload real company, student, or personal data.</div>
+
+<footer><b>Faculty:</b> Uday Kiran Kalyanam &middot; Course 25MB62A4 &middot; Dept of MBA (KLVZA)</footer>
+</div>
+<script>
+function cp(btn) {
+  var txt = btn.previousElementSibling.textContent;
+  navigator.clipboard.writeText(txt).then(function() {
+    btn.textContent = 'Copied!';
+    setTimeout(function() { btn.textContent = 'Copy'; }, 1400);
+  });
+}
+</script>
+</body></html>

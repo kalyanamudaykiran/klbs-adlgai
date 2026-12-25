@@ -37,11 +37,21 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 @media (max-width:720px) {
   .lab-grid { grid-template-columns:1fr; }
 }
+
+.filters { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 20px; }
+.fbtn { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:20px; padding:6px 14px; font-size:13px; font-weight:700; cursor:pointer; }
+.fbtn:hover, .fbtn.active { background:var(--amber); color:#14213D; border-color:var(--amber); }
+.lab .cmd-wrap { position:relative; }
+.lab .cmd { padding-right:64px; }
+.cp-btn { position:absolute; top:6px; right:6px; background:var(--panel); color:var(--amber); border:1px solid var(--line); border-radius:5px; padding:3px 8px; font-size:11px; font-weight:700; cursor:pointer; }
+.cp-btn:hover { border-color:var(--amber); }
+.lab.hide, .wk-head.hide { display:none; }
 </style></head><body>
 <header class="top">
   <div class="brand">ADL&amp;GAI &middot; 25MB62A4</div>
   <div class="crumb"><a href="index.html">Course</a> &nbsp;/&nbsp; All 26 Labs</div>
   <div class="grow"></div>
+  <a class="btn ghost" href="setup-guide.html">Setup Guide</a>
   <a class="btn ghost" href="weekly-plan.html">Weekly Plan</a>
   <a class="btn ghost" href="project.html">Project Guide</a>
   <a class="btn ghost" href="index.html">All modules</a>
@@ -59,16 +69,23 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
   &bull; <b>App labs (Streamlit):</b> Open the folder on GitHub or download the files, then run <code>pip install -r requirements.txt</code> and <code>streamlit run app.py</code>. GitHub Pages cannot run Streamlit apps &mdash; deploy yours on Streamlit Community Cloud.
 </div>
 
+<div class="filters" role="group" aria-label="Filter labs">
+  <button class="fbtn active" onclick="filterLabs('all', this)">All (26)</button>
+  <button class="fbtn" onclick="filterLabs('colab', this)">Colab Notebooks (9)</button>
+  <button class="fbtn" onclick="filterLabs('app', this)">Streamlit Apps (13)</button>
+  <button class="fbtn" onclick="filterLabs('ollama', this)">Local Ollama (3)</button>
+  <button class="fbtn" onclick="filterLabs('demo', this)">Demo Day (1)</button>
+</div>
 <div class="wk-head" id="week1">WEEK 1</div>
 <div class="lab-grid">
-  <div class="lab" id="lab01">
+  <div class="lab" data-kind="colab" id="lab01">
     <div><div class="tag">Lab 1 &middot; Notebook (Colab)</div><div class="ttl">Setup</div><div class="meta">Folder: <code>labs/W01A_lab01_setup/</code></div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W01A_lab01_setup/W01A_lab01_setup.ipynb" target="_blank" rel="noopener">Open in Colab</a>
       <a class="btn ghost" href="labs/W01A_lab01_setup/W01A_lab01_setup.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab06">
+  <div class="lab" data-kind="app" id="lab06">
     <div><div class="tag">Lab 6 &middot; App (Streamlit)</div><div class="ttl">First Streamlit App</div><div class="meta">Folder: <code>labs/W01B_lab06_first_app/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -80,14 +97,14 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week2">WEEK 2</div>
 <div class="lab-grid">
-  <div class="lab" id="lab02">
+  <div class="lab" data-kind="colab" id="lab02">
     <div><div class="tag">Lab 2 &middot; Notebook (Colab)</div><div class="ttl">Perceptron</div><div class="meta">Folder: <code>labs/W02A_lab02_perceptron/</code></div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W02A_lab02_perceptron/W02A_lab02_perceptron.ipynb" target="_blank" rel="noopener">Open in Colab</a>
       <a class="btn ghost" href="labs/W02A_lab02_perceptron/W02A_lab02_perceptron.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab07">
+  <div class="lab" data-kind="app" id="lab07">
     <div><div class="tag">Lab 7 &middot; App (Streamlit)</div><div class="ttl">Tables and KPIs</div><div class="meta">Folder: <code>labs/W02B_lab07_tables_kpis/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -99,14 +116,14 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week3">WEEK 3</div>
 <div class="lab-grid">
-  <div class="lab" id="lab03">
+  <div class="lab" data-kind="colab" id="lab03">
     <div><div class="tag">Lab 3 &middot; Notebook (Colab)</div><div class="ttl">Activation Functions</div><div class="meta">Folder: <code>labs/W03A_lab03_activations/</code></div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W03A_lab03_activations/W03A_lab03_activations.ipynb" target="_blank" rel="noopener">Open in Colab</a>
       <a class="btn ghost" href="labs/W03A_lab03_activations/W03A_lab03_activations.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab04">
+  <div class="lab" data-kind="colab" id="lab04">
     <div><div class="tag">Lab 4 &middot; Notebook (Colab)</div><div class="ttl">Churn Network</div><div class="meta">Upload <code>churn.csv</code> when the notebook asks.</div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W03B_lab04_churn_mlp/W03B_lab04_churn_mlp.ipynb" target="_blank" rel="noopener">Open in Colab</a>
@@ -118,7 +135,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week4">WEEK 4</div>
 <div class="lab-grid">
-  <div class="lab" id="lab05">
+  <div class="lab" data-kind="colab" id="lab05">
     <div><div class="tag">Lab 5 &middot; Notebook (Colab)</div><div class="ttl">Optimizers</div><div class="meta">Upload <code>churn.csv</code> when the notebook asks.</div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W04A_lab05_optimizers/W04A_lab05_optimizers.ipynb" target="_blank" rel="noopener">Open in Colab</a>
@@ -126,7 +143,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
       <a class="btn ghost" href="labs/W04A_lab05_optimizers/W04A_lab05_optimizers.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab08">
+  <div class="lab" data-kind="app" id="lab08">
     <div><div class="tag">Lab 8 &middot; App (Streamlit)</div><div class="ttl">Input Widgets</div><div class="meta">Folder: <code>labs/W04B_lab08_widgets/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -138,7 +155,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week5">WEEK 5</div>
 <div class="lab-grid">
-  <div class="lab" id="lab09">
+  <div class="lab" data-kind="app" id="lab09">
     <div><div class="tag">Lab 9 &middot; App (Streamlit)</div><div class="ttl">Layouts</div><div class="meta">Folder: <code>labs/W05A_lab09_layouts/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -146,7 +163,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
       <a class="btn ghost" href="labs/W05A_lab09_layouts/LAB_SHEET.md" target="_blank">Lab Sheet</a>
     </div>
   </div>
-  <div class="lab" id="lab10">
+  <div class="lab" data-kind="app" id="lab10">
     <div><div class="tag">Lab 10 &middot; App (Streamlit)</div><div class="ttl">File Upload and Memory</div><div class="meta">Folder: <code>labs/W05B_lab10_upload_state/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -158,14 +175,14 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week6">WEEK 6</div>
 <div class="lab-grid">
-  <div class="lab" id="lab11">
+  <div class="lab" data-kind="colab" id="lab11">
     <div><div class="tag">Lab 11 &middot; Notebook (Colab)</div><div class="ttl">CNN</div><div class="meta">Folder: <code>labs/W06A_lab11_cnn/</code></div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W06A_lab11_cnn/W06A_lab11_cnn.ipynb" target="_blank" rel="noopener">Open in Colab</a>
       <a class="btn ghost" href="labs/W06A_lab11_cnn/W06A_lab11_cnn.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab12">
+  <div class="lab" data-kind="colab" id="lab12">
     <div><div class="tag">Lab 12 &middot; Notebook (Colab)</div><div class="ttl">RNN</div><div class="meta">Upload <code>daily_sales.csv</code> when the notebook asks.</div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W06B_lab12_rnn/W06B_lab12_rnn.ipynb" target="_blank" rel="noopener">Open in Colab</a>
@@ -177,7 +194,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week7">WEEK 7</div>
 <div class="lab-grid">
-  <div class="lab" id="lab13">
+  <div class="lab" data-kind="colab" id="lab13">
     <div><div class="tag">Lab 13 &middot; Notebook (Colab)</div><div class="ttl">LSTM</div><div class="meta">Upload <code>daily_sales.csv</code> when the notebook asks.</div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W07A_lab13_lstm/W07A_lab13_lstm.ipynb" target="_blank" rel="noopener">Open in Colab</a>
@@ -185,7 +202,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
       <a class="btn ghost" href="labs/W07A_lab13_lstm/W07A_lab13_lstm.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab14">
+  <div class="lab" data-kind="app" id="lab14">
     <div><div class="tag">Lab 14 &middot; App (Streamlit) &middot; Release 1</div><div class="ttl">Model Behind a Screen</div><div class="meta">Folder: <code>labs/W07B_lab14_model_app/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -197,13 +214,13 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week8">WEEK 8</div>
 <div class="lab-grid">
-  <div class="lab" id="lab15">
+  <div class="lab" data-kind="ollama" id="lab15">
     <div><div class="tag">Lab 15 &middot; Notebook (Local Ollama)</div><div class="ttl">Ollama</div><div class="meta">Run this on a lab PC with Ollama running (not Colab).</div></div>
     <div class="ln">
       <a class="btn" href="labs/W08A_lab15_ollama/W08A_lab15_ollama.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab17">
+  <div class="lab" data-kind="app" id="lab17">
     <div><div class="tag">Lab 17 &middot; App (Streamlit)</div><div class="ttl">Chatbot</div><div class="meta">Folder: <code>labs/W08B_lab17_chatbot/</code> &middot; Needs Ollama or <code>MISTRAL_API_KEY</code>.</div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -215,7 +232,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week9">WEEK 9</div>
 <div class="lab-grid">
-  <div class="lab" id="lab21">
+  <div class="lab" data-kind="app" id="lab21">
     <div><div class="tag">Lab 21 &middot; App (Streamlit)</div><div class="ttl">Compare Models</div><div class="meta">Folder: <code>labs/W09A_lab21_compare_models/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -223,7 +240,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
       <a class="btn ghost" href="labs/W09A_lab21_compare_models/LAB_SHEET.md" target="_blank">Lab Sheet</a>
     </div>
   </div>
-  <div class="lab" id="lab23">
+  <div class="lab" data-kind="app" id="lab23">
     <div><div class="tag">Lab 23 &middot; App (Streamlit)</div><div class="ttl">Caching</div><div class="meta">Folder: <code>labs/W09B_lab23_caching/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -235,13 +252,13 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week10">WEEK 10</div>
 <div class="lab-grid">
-  <div class="lab" id="lab16">
+  <div class="lab" data-kind="ollama" id="lab16">
     <div><div class="tag">Lab 16 &middot; Notebook (Local Ollama)</div><div class="ttl">Prompting</div><div class="meta">Run this on a lab PC with Ollama running (not Colab).</div></div>
     <div class="ln">
       <a class="btn" href="labs/W10A_lab16_prompting/W10A_lab16_prompting.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab18">
+  <div class="lab" data-kind="ollama" id="lab18">
     <div><div class="tag">Lab 18 &middot; Notebook (Local Ollama)</div><div class="ttl">RAG</div><div class="meta">Run this on a lab PC with Ollama running (not Colab). Includes sample <code>policies/</code> PDFs and <code>test_questions.csv</code>.</div></div>
     <div class="ln">
       <a class="btn" href="https://github.com/kalyanamudaykiran/klbs-adlgai/tree/main/labs/W10B_lab18_rag" target="_blank" rel="noopener">Open Folder</a>
@@ -252,7 +269,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week11">WEEK 11</div>
 <div class="lab-grid">
-  <div class="lab" id="lab20">
+  <div class="lab" data-kind="app" id="lab20">
     <div><div class="tag">Lab 20 &middot; App (Streamlit) &middot; Release 2</div><div class="ttl">Document Assistant</div><div class="meta">Folder: <code>labs/W11A_lab20_rag_app/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -260,7 +277,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
       <a class="btn ghost" href="labs/W11A_lab20_rag_app/LAB_SHEET.md" target="_blank">Lab Sheet</a>
     </div>
   </div>
-  <div class="lab" id="lab24">
+  <div class="lab" data-kind="app" id="lab24">
     <div><div class="tag">Lab 24 &middot; App (Streamlit)</div><div class="ttl">Guardrails</div><div class="meta">Folder: <code>labs/W11B_lab24_guardrails/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -272,14 +289,14 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week12">WEEK 12</div>
 <div class="lab-grid">
-  <div class="lab" id="lab19">
+  <div class="lab" data-kind="colab" id="lab19">
     <div><div class="tag">Lab 19 &middot; Notebook (Colab GPU)</div><div class="ttl">Transformers and Diffusion</div><div class="meta">Folder: <code>labs/W12A_lab19_generative/</code></div><div class="warn">Choose a GPU runtime first (Runtime &rarr; Change runtime type &rarr; T4 GPU).</div></div>
     <div class="ln">
       <a class="btn" href="https://colab.research.google.com/github/kalyanamudaykiran/klbs-adlgai/blob/main/labs/W12A_lab19_generative/W12A_lab19_generative.ipynb" target="_blank" rel="noopener">Open in Colab</a>
       <a class="btn ghost" href="labs/W12A_lab19_generative/W12A_lab19_generative.ipynb" download>Download .ipynb</a>
     </div>
   </div>
-  <div class="lab" id="lab22">
+  <div class="lab" data-kind="app" id="lab22">
     <div><div class="tag">Lab 22 &middot; App (Streamlit)</div><div class="ttl">Images and Text</div><div class="meta">Folder: <code>labs/W12B_lab22_multimodal/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -291,7 +308,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 
 <div class="wk-head" id="week13">WEEK 13</div>
 <div class="lab-grid">
-  <div class="lab" id="lab25">
+  <div class="lab" data-kind="app" id="lab25">
     <div><div class="tag">Lab 25 &middot; App (Streamlit) &middot; Release 3</div><div class="ttl">Final Prototype</div><div class="meta">Folder: <code>labs/W13A_lab25_final_prototype/</code></div></div>
     <div class="cmd">pip install -r requirements.txt<br>streamlit run app.py</div>
     <div class="ln">
@@ -299,7 +316,7 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
       <a class="btn ghost" href="labs/W13A_lab25_final_prototype/LAB_SHEET.md" target="_blank">Lab Sheet</a>
     </div>
   </div>
-  <div class="lab" id="lab26">
+  <div class="lab" data-kind="demo" id="lab26">
     <div><div class="tag">Lab 26 &middot; Demo Day (Sheet Only)</div><div class="ttl">Demo Day</div><div class="meta">Folder: <code>labs/W13B_lab26_demo_day/</code></div></div>
     <div class="ln">
       <a class="btn" href="labs/W13B_lab26_demo_day/LAB_SHEET.md" target="_blank">Lab Sheet</a>
@@ -309,4 +326,26 @@ footer { margin-top:34px; color:#94A3B8; font-size:13px; line-height:1.7; border
 </div>
 
 <footer><b>Faculty:</b> Uday Kiran Kalyanam &middot; Course 25MB62A4 &middot; Dept of MBA (KLVZA)</footer>
-</div></body></html>
+</div>
+<script>
+function cpCmd(btn) {
+  var cmd = btn.previousElementSibling.innerText;
+  navigator.clipboard.writeText(cmd).then(function() {
+    btn.textContent = 'Copied!';
+    setTimeout(function() { btn.textContent = 'Copy'; }, 1400);
+  });
+}
+function filterLabs(kind, btn) {
+  document.querySelectorAll('.fbtn').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+  document.querySelectorAll('.lab').forEach(function(card) {
+    card.classList.toggle('hide', kind !== 'all' && card.getAttribute('data-kind') !== kind);
+  });
+  document.querySelectorAll('.wk-head').forEach(function(wh) {
+    var grid = wh.nextElementSibling;
+    var vis = grid && grid.querySelectorAll('.lab:not(.hide)').length > 0;
+    wh.classList.toggle('hide', !vis);
+  });
+}
+</script>
+</body></html>
